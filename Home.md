@@ -1,6 +1,6 @@
 Welcome to the Aboutus wiki!
 
-JIT  is    focused  on  research   in  Inventing    new   Technolgies  acc  to client  satisfaction.
+JIT  is    focused  on  research   in  Inventing    new   Technologies  acc  to client  satisfaction.
 
 
 Jemin Information Technology is otherwise known as JIT is a product based Org. 
@@ -25,11 +25,11 @@ software engineering , research , and Quality Analysis.
 Why Us?
 ------
 
-We always focused on Jemin Research
+We always focused on Wilmix Research
 
-Lab (JRL) Techniques that give Best Product for our IT industry.
+Lab (WRL) Techniques that give Best Product for our IT industry.
 
-So JRL is meant for Testing
+So WRL is meant for Testing
 
 Software Quality for any IT and
 
@@ -41,12 +41,12 @@ We can Charge rupees 1500 for
 
 any projects. 
 
-Jemin Research Centre (JSR)-part2:
+Wilmix Research Centre (WSR)-part2:
 ---------------------------------
 
-JSR is the part of (JIT). JSR is focused on Testing the
+WSR is the part of (JIT). WSR is focused on Testing the
 
-quality of any software products which meets client requirement or not. JSR contains Jemin Research Lab.
+quality of any software products which meets client requirement or not. WSR contains Wilmix Research Lab.
 
 Wilmix Product Development Life Cycle (WPDLC)
 
@@ -76,7 +76,7 @@ BUILD    a   SPEED  GROWTH  LIFE    CYCLE  BY  OUR  SELF
 SAVES  TIME  For    the    Clients.
 Reduced development costs.
 Better global and local reach.
-Use   Jemin  Research   LAB -Part2 (JSR) Techniques    to    choose    the  appropriate    Technologies .
+Use   Wilmix  Research   LAB -Part2 (WSR) Techniques    to    choose    the  appropriate    Technologies .
 
 What did this Organization is focused for?
 -----------------------------------------
@@ -102,7 +102,7 @@ Product Categories
 Operating  system  Development
 Inventing    standard    Technology  according    to  market   standards.
 Utilities
-Banking  and   Finance  Domian
+Banking  and   Finance  Domain
 Customer  Service
 Insurance  Domain
 Human  Resources   Domain
