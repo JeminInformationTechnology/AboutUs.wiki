@@ -1,9 +1,15 @@
 Welcome to the Aboutus wiki!
+==============================
 
 JIT  is    focused  on  research   in  Inventing    new   Technologies  acc  to client  satisfaction.
 
 
 Jemin Information Technology is otherwise known as JIT is a product based Org. 
+
+
+JeminInformationtechnology  has powerful and God Wisdom Advanced Business Technologies like JDollar(JWEB), 
+
+DOTWEB,JSWORD,NJDollar. So it is ranked as Rank Z' Organization.
 
 
 It  is  one of  the  Best  Research  Organization  with 
